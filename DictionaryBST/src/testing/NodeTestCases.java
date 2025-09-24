@@ -6,8 +6,16 @@ import org.junit.jupiter.api.Test;
 
 import steele.Node;
 
+/**
+ * Test cases for the Node class
+ * @author KevinSteele
+ * @version 1.0
+ * @since 2025-09-24
+ */
 class NodeTestCases {
-	
+	/**
+	 * Test node creation
+	 */
 	@Test
 	public void testNodeCreation() {
 		Node node = new Node("test");
@@ -16,7 +24,9 @@ class NodeTestCases {
 		assertNull(node.left);
 		assertNull(node.right);
 	}
-	
+	/**
+	 * Test linking nodes
+	 */
 	@Test
 	public void testNodeLinks() {
 		Node parent = new Node("parent");
@@ -29,7 +39,9 @@ class NodeTestCases {
 		assertEquals("left", parent.left.word);
 		assertEquals("right", parent.right.word);
 	}
-	
+	/**
+	 * Test self-referential links
+	 */
 	@Test 
 	public void testNodeSelfLink() {
 		Node node = new Node("self");

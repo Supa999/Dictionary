@@ -20,6 +20,9 @@ import javax.swing.JTextArea;
 /**
  * Dictionary GUI application using Swing
  * Allows users to add, find, display, and clear words in a dictionary
+ * @author KevinSteele
+ * @version 1.0
+ * @since 2025-09-24
  */
 public class DictionaryWindow {
 

@@ -3,6 +3,9 @@ package steele;
 
 /**
  * Dictionary class implementing a binary search tree for storing words
+ * @author KevinSteele
+ * @version 1.0
+ * @since 2025-09-24
  */
 public class Dictionary {
 	private Node root; // root node of the binary search tree
