@@ -1,15 +1,24 @@
 package steele;
 
 
-
+/**
+ * Dictionary class implementing a binary search tree for storing words
+ */
 public class Dictionary {
-	private Node root;
+	private Node root; // root node of the binary search tree
 	
+	/**
+	 * Constructor to create an empty dictionary
+	 */
 	public Dictionary() {
 		this.root = null;
 	
 	}
 	
+	/**
+	 * Insert a word into the dictionary
+	 * @param word the word to insert
+	 */
 	public void insertWordNode(String word) {
 		if(root == null) {
 			root = new Node(word);
@@ -37,6 +46,11 @@ public class Dictionary {
 		}
 	}
 	
+	/**
+	 * Check if a word exists in the dictionary
+	 * @param word the word to check
+	 * @return true if the word exists, false otherwise
+	 */
 	public boolean checkWord(String word) {
 		if(root == null) {
 			return false;
@@ -65,10 +79,17 @@ public class Dictionary {
 		
 	}
 	
+	/**
+	 * Clear the dictionary
+	 */
 	public void clear() {
 		root = null;
 	}
 	
+	/**
+	 * Return a string representation of the dictionary
+	 * @return a string with all words in the dictionary in alphabetical order
+	 */
 	@Override
 	public String toString() {
 		StringBuilder sb = new StringBuilder();
@@ -76,6 +97,11 @@ public class Dictionary {
 		return sb.toString();
 	}
 	
+	/**
+	 * Helper method for in-order traversal of the binary search tree
+	 * @param node the current node
+	 * @param sb the StringBuilder to append words to
+	 */
 	public void toStringHelper(Node node, StringBuilder sb) {
 		if(node != null) {
 			toStringHelper(node.left, sb);

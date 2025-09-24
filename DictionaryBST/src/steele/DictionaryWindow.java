@@ -17,16 +17,20 @@ import javax.swing.JScrollPane;
 import javax.swing.JTextArea;
 
 
+/**
+ * Dictionary GUI application using Swing
+ * Allows users to add, find, display, and clear words in a dictionary
+ */
 public class DictionaryWindow {
 
-	private JFrame frame;
-	private JTextField wordInputField;
-	private JButton addWord;
-	private JButton findWord;
-	private JButton displayDictionary;
-	private JTextArea displayArea;
-	private Dictionary dictionary;
-	private JButton clearBtn;
+	private JFrame frame; // Main application window
+	private JTextField wordInputField; // Input field for entering words
+	private JButton addWord; // Button to add a word to the dictionary
+	private JButton findWord; // Button to find a word in the dictionary
+	private JButton displayDictionary; // Button to display all words in the dictionary
+	private JTextArea displayArea; // Area to display messages and dictionary contents
+	private Dictionary dictionary; // Dictionary instance to manage words
+	private JButton clearBtn; // Button to clear the dictionary
 	
 
 	/**
@@ -54,6 +58,9 @@ public class DictionaryWindow {
 		createEvents();
 	}
 	
+	/**
+	 * Create action listeners for buttons
+	 */
 	public void createEvents() {
 		addWord.addActionListener(new ActionListener() {
 			@Override
